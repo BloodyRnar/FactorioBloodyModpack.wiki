@@ -1,0 +1,3 @@
+Welcome to the FactorioBloodyModpack wiki!
+
+See the README...
